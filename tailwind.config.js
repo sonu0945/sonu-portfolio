@@ -1,0 +1,1 @@
+export default {content:['./index.html','./src/**/*.{js,jsx}'],theme:{extend:{colors:{ink:'#070B18',panel:'#0E1528',blue:'#3B82F6',mint:'#34D399'},fontFamily:{sans:['Inter','system-ui','sans-serif'],display:['"Space Grotesk"','system-ui','sans-serif']}}}};
